@@ -24,7 +24,7 @@ To run this script, follow these steps:
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/Amirprx3/password-generator.git
+    git clone https://github.com/S1L3NT3XPL01T/password-generator.git
     cd password-generator
     ```
 
@@ -51,7 +51,7 @@ To run this script, follow these steps:
 
 ## Author
 
-- **Amirprx3** - [GitHub](https://github.com/Amirprx3)
+- **S1L3NT3XPL01T** - [GitHub](https://github.com/S1L3NT3XPL01T)
 
 
 # License
