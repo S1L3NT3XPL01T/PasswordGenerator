@@ -41,8 +41,6 @@ To run this script, follow these steps:
     - Specify how many passwords you need.
     - The generated passwords will be saved in the file with the name you specify.
 
-## Example Output
-![alt image](image.jpg)
 ## Requirements
 
 - Python 3.x
